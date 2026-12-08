@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#090d1b"><title>FLEX SOLVER | طلب حل</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<div class="ambient a1"></div><div class="ambient a2"></div>
+<div class="shell">
+<aside class="sidebar">
+ <a class="brand" href="#"><span class="brand-icon">F</span><span><b>FLEX</b><small>SOLVER PLATFORM</small></span></a>
+ <div class="side-caption">القائمة الرئيسية</div>
+ <button class="side-link active" data-page="home"><i>⌂</i> الرئيسية</button>
+ <button class="side-link" data-page="services"><i>▦</i> الأقسام والخدمات</button>
+ <a class="side-link" href="https://t.me/flexsolver" target="_blank" rel="noopener"><i>➤</i> قناة التليجرام</a>
+ <div class="side-bottom"><span class="live-dot"></span><span>استقبال الطلبات متاح</span></div>
+ <button class="admin-link" id="openAdmin">⚙ دخول الإدارة</button>
+</aside>
+<main class="main">
+ <header class="topbar"><div><div class="tiny-label">FLEX LEARNING SERVICES</div><h1 id="pageHeading">أهلاً بك في فليكس</h1></div><div class="top-actions"><span class="secure">● نظام طلبات مباشر</span><button class="mobile-admin" id="openAdminMobile">الإدارة</button></div></header>
+ <section id="homePage" class="page">
+  <div class="hero panel">
+   <div class="hero-copy"><span class="tag">منصة FLEX SOLVER</span><h2>اختار قسمك.<br><em>وخلّي الباقي علينا.</em></h2><p>خدمات حل منظمة للمرحلة الثانوية، مع متابعة طلبك من لحظة الإرسال وحتى المراجعة.</p><button class="gradient-btn" data-goto="services">استعرض الأقسام <b>←</b></button></div>
+   <div class="hero-art"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="hero-core">F<span>+</span></div><div class="float-card fc-one">✦ <small>طلب جديد</small></div><div class="float-card fc-two">✓ <small>متابعة الطلب</small></div></div>
+  </div>
+  <div class="section-head"><div><span class="tiny-label">OUR SERVICES</span><h2>خدماتنا التعليمية</h2></div><span class="section-note">أسعار موحدة وواضحة</span></div>
+  <div class="service-grid">
+   <article class="service-card"><div class="card-icon purple">⌘</div><span class="level">أولى ثانوي</span><h3>Java</h3><div class="price">40 <small>جنيه</small></div><button class="outline-btn" data-order="first_java">اطلب الخدمة <b>←</b></button></article>
+   <article class="service-card"><div class="card-icon blue">◈</div><span class="level">تانية ثانوي</span><h3>الثقافة المالية</h3><div class="price">50 <small>جنيه</small></div><button class="outline-btn" data-order="second_finance">اطلب الخدمة <b>←</b></button></article>
+   <article class="service-card"><div class="card-icon cyan">🐍</div><span class="level">تانية ثانوي</span><h3>Python</h3><div class="price">50 <small>جنيه</small></div><button class="outline-btn" data-order="second_python">اطلب الخدمة <b>←</b></button></article>
+   <article class="service-card"><div class="card-icon pink">JS</div><span class="level">تانية ثانوي</span><h3>Java</h3><div class="price">50 <small>جنيه</small></div><button class="outline-btn" data-order="second_java">اطلب الخدمة <b>←</b></button></article>
+  </div>
+  <div class="tofas-banner panel"><div><span class="tag gold-tag">خدمة مستقلة</span><h3>حل توفاس</h3><p>اطلب خدمة توفاس من خلال نموذج الطلب المخصص.</p></div><div class="tofas-price">80 <small>جنيه</small><button class="gradient-btn gold-btn" data-order="tofas">اطلب توفاس ←</button></div></div>
+ </section>
+ <section id="servicesPage" class="page hidden">
+  <div class="section-head"><div><span class="tiny-label">CHOOSE YOUR SERVICE</span><h2>اختار المرحلة والقسم</h2><p>حدد الخدمة المناسبة ثم أكمل بيانات الطلب.</p></div></div>
+  <div class="level-block"><h3><span class="level-badge">01</span> أولى ثانوي</h3><div class="service-grid one"><article class="service-card"><div class="card-icon purple">⌘</div><span class="level">لغة البرمجة</span><h3>Java</h3><div class="price">40 <small>جنيه</small></div><button class="outline-btn" data-order="first_java">اختيار القسم ←</button></article></div></div>
+  <div class="level-block"><h3><span class="level-badge">02</span> تانية ثانوي</h3><div class="service-grid"><article class="service-card"><div class="card-icon blue">◈</div><span class="level">المادة</span><h3>الثقافة المالية</h3><div class="price">50 <small>جنيه</small></div><button class="outline-btn" data-order="second_finance">اختيار القسم ←</button></article><article class="service-card"><div class="card-icon cyan">🐍</div><span class="level">لغة البرمجة</span><h3>Python</h3><div class="price">50 <small>جنيه</small></div><button class="outline-btn" data-order="second_python">اختيار القسم ←</button></article><article class="service-card"><div class="card-icon pink">JS</div><span class="level">لغة البرمجة</span><h3>Java</h3><div class="price">50 <small>جنيه</small></div><button class="outline-btn" data-order="second_java">اختيار القسم ←</button></article></div></div>
+  <div class="level-block"><h3><span class="level-badge gold-badge">03</span> خدمات إضافية</h3><div class="service-grid one"><article class="service-card tofas-card"><div class="card-icon gold">✦</div><span class="level">خدمة مستقلة</span><h3>حل توفاس</h3><div class="price">80 <small>جنيه</small></div><button class="outline-btn" data-order="tofas">اختيار القسم ←</button></article></div></div>
+ </section>
+ <footer><span>© 2026 FLEX SOLVER</span><a href="https://t.me/flexsolver" target="_blank" rel="noopener">قناة التليجرام ↗</a></footer>
+</main>
+</div>
+<div class="modal-backdrop hidden" id="orderModal"><div class="modal order-modal"><button class="close" data-close="orderModal">×</button><span class="tag">NEW ORDER</span><h2>تأكيد طلب الخدمة</h2><div class="chosen-service"><div><small>القسم المختار</small><b id="chosenName">Java</b></div><strong id="chosenPrice">40 جنيه</strong></div>
+ <div class="payment-box"><div><small>حوّل قيمة الطلب إلى فودافون كاش</small><b id="paymentNumber">01030814309</b></div><button id="copyPayment" class="copy-btn">نسخ الرقم</button></div>
+ <form id="orderForm"><label>كود الطالب</label><input id="studentCode" required minlength="3" maxlength="100" placeholder="اكتب كود حساب المنصة"><label>كلمة مرور المنصة</label><input id="studentPassword" type="password" required maxlength="200" placeholder="اكتب كلمة المرور"><label>رقم الهاتف الذي تم التحويل منه</label><input id="payerPhone" inputmode="tel" required placeholder="01xxxxxxxxx"><label class="check-label"><input type="checkbox" id="confirmPayment" required><span>أؤكد أنني حولت المبلغ الموضح بالأعلى.</span></label><button class="gradient-btn full-btn" type="submit">تم التحويل وإرسال الطلب <b>←</b></button><p id="orderError" class="form-error"></p></form>
+ <p class="privacy-note">بيانات الحساب تُحفظ مشفّرة وتظهر لمسؤول الطلبات فقط لإتمام الخدمة. لا تستخدم كلمة مرور حسابك الشخصي الأساسية إذا لم تكن مرتاحاً لمشاركتها.</p>
+</div></div>
+<div class="modal-backdrop hidden" id="successModal"><div class="modal success-modal"><div class="success-ring"><span>✓</span></div><h2>تم استلام طلبك</h2><p>سيتم مراجعة طلبك خلال ساعة</p><div class="order-ref" id="orderRef"></div><button class="gradient-btn full-btn" data-close="successModal">تمام</button></div></div>
+<div class="modal-backdrop hidden" id="adminModal"><div class="modal admin-modal"><button class="close" data-close="adminModal">×</button><div id="adminLoginView"><span class="tag">ADMIN ACCESS</span><h2>تسجيل دخول الإدارة</h2><p class="muted">لوحة خاصة لمراجعة جميع طلبات العملاء من أي محافظة.</p><form id="adminLoginForm"><label>اسم المستخدم</label><input id="adminUsername" required autocomplete="username" placeholder="اسم المستخدم"><label>كلمة المرور</label><input id="adminPassword" type="password" required autocomplete="current-password" placeholder="كلمة مرور الإدارة"><button class="gradient-btn full-btn">دخول لوحة الإدارة</button><p id="adminError" class="form-error"></p></form></div>
+ <div id="adminDashboard" class="hidden"><div class="admin-head"><div><span class="tag">CONTROL CENTER</span><h2>طلبات العملاء</h2></div><button id="adminLogout" class="copy-btn">تسجيل خروج</button></div><div class="admin-stats"><div><small>كل الطلبات</small><b id="statTotal">0</b></div><div><small>قيد المراجعة</small><b id="statPending">0</b></div><div><small>مكتملة</small><b id="statCompleted">0</b></div></div><div class="filter-row"><select id="statusFilter"><option value="all">كل الطلبات</option><option value="pending">جديد</option><option value="reviewing">قيد المراجعة</option><option value="completed">مكتمل</option><option value="rejected">مرفوض</option></select><button id="refreshOrders" class="copy-btn">تحديث ↻</button></div><div id="ordersList" class="orders-list"></div></div>
+</div></div>
+<script src="/app.js"></script>
+</body></html>
